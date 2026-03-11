@@ -1,0 +1,164 @@
+.about-header {
+  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary-dark-light) 100%);
+  color: var(--white);
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about-header h1 {
+  font-size: 48px;
+  color: var(--white);
+  margin-bottom: 15px;
+}
+
+.about-header p {
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.about-intro {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 60px;
+}
+
+.about-intro h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  color: var(--primary-dark);
+}
+
+.about-intro p {
+  font-size: 16px;
+  color: var(--text-light);
+  line-height: 1.8;
+}
+
+.mission-vision {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 80px;
+}
+
+.mission-vision .card {
+  padding: 40px;
+}
+
+.mission-vision h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: var(--primary-dark);
+}
+
+.mission-vision p {
+  color: var(--text-light);
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.parent-section {
+  background: linear-gradient(135deg, rgba(10, 37, 64, 0.05) 0%, rgba(212, 175, 55, 0.05) 100%);
+}
+
+.parent-info {
+  text-align: center;
+}
+
+.parent-info h2 {
+  font-size: 40px;
+  margin-bottom: 30px;
+  color: var(--primary-dark);
+}
+
+.parent-card {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 40px;
+}
+
+.parent-card p {
+  font-size: 16px;
+  color: var(--text-dark);
+  margin-bottom: 20px;
+  line-height: 1.8;
+}
+
+.parent-card p:last-child {
+  margin-bottom: 0;
+}
+
+.parent-card strong {
+  color: var(--accent-gold);
+}
+
+.team-section {
+  background: var(--white);
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.team-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.team-image {
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+}
+
+.team-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.team-card:hover .team-image img {
+  transform: scale(1.1);
+}
+
+.team-info {
+  padding: 25px;
+  text-align: center;
+}
+
+.team-info h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: var(--primary-dark);
+}
+
+.role {
+  color: var(--accent-gold);
+  font-weight: 600;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.team-info .bio {
+  color: var(--text-light);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .mission-vision {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .about-intro h2 {
+    font-size: 32px;
+  }
+
+  .parent-info h2 {
+    font-size: 32px;
+  }
+}
